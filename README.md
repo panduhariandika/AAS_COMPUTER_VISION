@@ -16,7 +16,7 @@ Program ini melakukan Optical Character Recognition (OCR) pada gambar plat nomor
 Alih-alih melatih model khusus deteksi karakter, program ini memanfaatkan VLM general-purpose yang sudah "melek visual". Setiap gambar plat dikirim ke model bersama prompt instruksi:
 
 ```
-What is the license plate number shown in this image? Respond only with the plate number.
+What is the license plate number shown in this image? 
 ```
 
 Model memproses gambar dan mengembalikan teks plat nomor sebagai hasil prediksi.
