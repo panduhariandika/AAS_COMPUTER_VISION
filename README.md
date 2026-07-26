@@ -182,3 +182,6 @@ Dari sampel di atas terlihat dua pola error yang paling sering muncul:
 
 - Model dijalankan sepenuhnya lokal lewat LM Studio, tidak ada data yang dikirim ke server eksternal.
 - `temperature` diset ke `0.0` agar hasil prediksi konsisten (deterministik) antar percobaan.
+
+Vidio yt penjelasan source code 
+(https://youtu.be/22l7mb3Yhi8)
