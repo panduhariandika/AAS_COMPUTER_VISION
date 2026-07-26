@@ -108,7 +108,8 @@ Ganti dengan path lokal tempat kamu menyimpan folder dataset tersebut.
 ### 5. Jalankan program
 
 ```bash
-python main.py
+python main.py/
+py main.py
 ```
 
 Program akan:
